@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🚀 Nixie Countdown Timer
+# 🚀 Countdown Timer
 
-**A zero-dependency Python desktop countdown timer with Nixie-tube styling, multi-event tracking, session persistence, and a synthesized chime alarm.**
+**A zero-dependency Python desktop countdown timer with digital tube-style cards, multi-event tracking, session persistence, and a synthesized chime alarm.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -32,7 +32,7 @@
 
 ## 📖 About the Project
 
-**Nixie Countdown Timer** is a lightweight desktop application built entirely with Python's standard library. It tracks upcoming milestones—such as birthdays, launches, holidays, and deadlines—with a warm amber Nixie-tube-inspired display that ticks down live every second.
+**Countdown Timer** is a lightweight desktop application built entirely with Python's standard library. It tracks upcoming milestones—such as birthdays, launches, holidays, and deadlines—with a warm amber digital display that ticks down live every second.
 
 Unlike web-based countdown tools that rely on third-party date libraries or cloud accounts, this app computes all date/time breakdowns, calendar month differences, input validations, and local persistence using built-in Python modules (`datetime`, `calendar`, `tkinter`, `json`, and `wave`).
 
@@ -40,7 +40,7 @@ Unlike web-based countdown tools that rely on third-party date libraries or clou
 
 ## ✨ Features
 
-- 🕰️ **Nixie-Tube Visual Display** — Dark glass tube cards with warm amber digits (`DAYS : HOURS : MINUTES : SECONDS`) that switch to green when reached.
+- 🕰️ **Digital Tube Visual Display** — Dark glass-style digit cards with warm amber digits (`DAYS : HOURS : MINUTES : SECONDS`) that switch to green when reached.
 - 📅 **Calendar Months Mode** — Toggle **Show Months Tube** to view `MONTHS : DAYS : HOURS : MINUTES : SECONDS`, or keep the compact calendar breakdown subtitle below the days display.
 - ⏱️ **Flexible Time Input** — Supports 24-hour (`HH:MM`, `HH:MM:SS`) and 12-hour (`HH:MM AM/PM`) formats; omitting the time defaults to local midnight (`00:00:00`).
 - ⚠️ **Smart Input Validation** — Inline warning banners and field highlights catch blank event names, invalid calendar dates, malformed times, past dates, and overflow beyond `9999` days.
@@ -54,7 +54,7 @@ Unlike web-based countdown tools that rely on third-party date libraries or clou
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **GUI / Frontend** | `tkinter`, `ttk` | Desktop window, Nixie digit cards, scrollable canvas, dialogs |
+| **GUI / Frontend** | `tkinter`, `ttk` | Desktop window, digital digit cards, scrollable canvas, dialogs |
 | **Core Logic** | `datetime`, `calendar`, `re`, `math`, `dataclasses` | Date/time parsing, validation, overflow checks, countdown math |
 | **Audio** | `wave`, `struct`, `subprocess`, `shutil`, `tempfile` | In-memory WAV chime synthesis & cross-platform playback (`afplay` / `winsound` / `paplay` / `aplay` / bell fallback) |
 | **Storage** | `json`, `pathlib`, `uuid` | Local persistence in `events.json` |
@@ -78,7 +78,7 @@ Unlike web-based countdown tools that rely on third-party date libraries or clou
 
 ```text
 Countdown-Timer/
-├── app.py               # Tkinter GUI, Nixie tube cards, event loop, and alert wiring
+├── app.py               # Tkinter GUI, digital digit cards, event loop, and alert wiring
 ├── countdown_core.py    # Input validation, datetime parsing, countdown math, JSON store
 ├── alarm.py             # Standard-library WAV chime generator and async audio player
 ├── test_countdown.py    # Unit tests and mocked Tkinter UI integration tests (20 tests)
@@ -228,5 +228,4 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for full details.
 
 - **Author:** Pabitra Lenka — [@pabitralenka07](https://github.com/pabitralenka07) <!-- TODO: Add email or portfolio link if desired -->
 - **Acknowledgments:**
-  - Visual aesthetic inspired by analog Nixie-tube countdown clocks ([Nixieshop](https://nixieshop.com/)).
   - Built for the **Tier 1 Beginner Countdown Timer** project specification using pure Python.
